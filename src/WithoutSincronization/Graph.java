@@ -6,23 +6,35 @@ import java.util.*;
 
 public class Graph {
 
-    private Map<Node, List<Node>> graphList;
-    public int nodeWeight = 0;
+    public Map<Node, List<Node>> graphList;
     public Double dumpingFactor;
-
-    /*
-         fare nodeWeight QUA
-
-         farlo nel PageRank alg
-     */
-
 
 
     public Graph() {
         graphList = new HashMap<>();
     }
 
-    public void GraphGenerator (int V, int E){
+    public int edgesOUT(Node source){
+       if(source == null || !graphList.containsKey(source)){
+           return 0;
+       }
+        return  graphList.get(source).size();
+    }
+
+    public int edgesIN(Node source){
+        if(source == null || !graphList.containsKey(source)){
+            return 0;
+        }
+            int counter = 0;
+        for (List<Node> in : graphList.values()) {
+            if(in.contains(source)){
+                counter++;
+            }
+        }
+        return counter;
+    }
+
+    public void graphGenerator(int V, int E){
         if(V < 1 || E < 1){
             Logger.error("The numebers are Wrong");
             return;
@@ -63,42 +75,14 @@ public class Graph {
         graphList.get(source).add(destination);
     }
 
-    public void removeNode(Node node){
-        if(node == null){
-            Logger.error("Node is Null");
-            return;
-        }else{
-            graphList.remove(node);
-            for (List<Node> neighbors : graphList.values()) {
-                neighbors.removeIf(n -> n.equals(node));
-            }
-        }
+    public double graphSize(){
+        return graphList.size();
     }
 
-    public void DumpingFactorSize (Double n){
+    public void dumpingFactorSize(Double n){
         if(n > 1) Logger.error("The number is too high");
         if(n < 0) Logger.error("can't be below 0");
         dumpingFactor = n;
-    }
-
-    public void removeEdge(Node source, Node destination)
-    {
-        if(source == null) {
-            Logger.error("The source is Null");
-            return;
-        }
-        if(destination == null){
-            Logger.error("Destination is null");
-            return;
-        }
-        List<Node> neighboards = graphList.get(source);
-
-        if(neighboards == null ){
-            Logger.error("Destination is null");
-            return;
-        }
-
-        neighboards.removeIf(n -> n.equals(destination));
     }
 
     public void printGraph()

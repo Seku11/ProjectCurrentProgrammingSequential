@@ -11,18 +11,26 @@ public class Main {
         Graph g = new Graph();
         Scanner sc = new Scanner(System.in);
 
-        PageRankAlg j = new PageRankAlg();
+
 
         System.out.print("Choose the Verticies and the Edges: ");
-        g.GraphGenerator(sc.nextInt(), sc.nextInt());
+        g.graphGenerator(sc.nextInt(), sc.nextInt());
 
         System.out.print("Choose how many times you want to calculate the pagerank: ");
-        j.NumberOfIterations(sc.nextInt());
+        int interaction = sc.nextInt();
+        PageRankAlg page = new PageRankAlg(g, interaction);
 
-        System.out.print("Choose the Dumping Factor: ");
-        g.DumpingFactorSize(sc.nextDouble());
+        System.out.print("Choose the Dumping Factor (use the . not the comma): ");
+        g.dumpingFactorSize(sc.nextDouble());
+
+
+
 
         g.printGraph();
+        page.printPageRank(page.pageRank());
+
+
+
 
     }
 

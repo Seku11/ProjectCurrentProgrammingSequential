@@ -1,12 +1,11 @@
 package WithoutSincronization;
 
-import java.util.HashMap;
-import java.util.List;
+import WithoutSincronization.util.Logger;
 
 public class Node {
 
     private final int ID;
-    private int weigth;
+    public double nodeweigth;
 
     public Node(int ID) {
         this.ID = ID;
@@ -15,23 +14,6 @@ public class Node {
     public int getID() {
         return ID;
     }
-
-
-
-
-
-//    public double ProbabilityOFExitLPj(){
-//        if(ExitNode.isEmpty() && EnterNode.isEmpty()){
-//            return initialWeight;
-//        }else {
-//            initialWeight = initialWeight / ExitNode.size();
-//        }
-//        return initialWeight;
-//    }
-
-
-
-
 
 
 }
