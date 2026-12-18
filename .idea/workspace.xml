@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="94129311-5a0c-4f0b-86f0-b8a501259153" name="Changes" comment="All expect the code in Pagerank Plz fix it por favor u can do it!!!yes" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Merge.Settings">
+    <option name="BRANCH" value="origin/main" />
+  </component>
+  <component name="Git.Settings">
+    <excluded-from-favorite>
+      <branch-storage>
+        <map>
+          <entry type="LOCAL">
+            <value>
+              <list>
+                <branch-info repo="$PROJECT_DIR$" source="main" />
+              </list>
+            </value>
+          </entry>
+        </map>
+      </branch-storage>
+    </excluded-from-favorite>
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Seku11&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Seku11/ProjectCurrentProgrammingSequential.git&quot;,
+    &quot;accountId&quot;: &quot;41e5183a-9667-43bd-b0a2-72e2254c77d6&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0002468455125042" />
+      <entry key="MS500" value="1.4172382358845552" />
+      <entry key="S2" value="4.56742431102673" />
+      <entry key="S5" value="7.111235741600588" />
+      <entry key="S10" value="9.638736218409916" />
+      <entry key="S30" value="17.933803312089612" />
+      <entry key="S60" value="29.123241060045547" />
+      <entry key="M2" value="45.10162592096411" />
+      <entry key="M5" value="68.62824462181412" />
+      <entry key="M10" value="87.77838871794145" />
+      <entry key="M15" value="99.09223984943243" />
+      <entry key="M30" value="117.69000391443726" />
+      <entry key="H1" value="142.08854441400578" />
+      <entry key="H2" value="200.05381651839866" />
+      <entry key="H4" value="364.7490888066942" />
+      <entry key="D1" value="1107.502542333847" />
+      <entry key="W1" value="1427.8548407184023" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.931693991663391E-280" />
+      <entry key="MS500" value="1.1407426147423185E-56" />
+      <entry key="S2" value="1.0334677207357706E-14" />
+      <entry key="S5" value="2.5451816412087237E-6" />
+      <entry key="S10" value="0.0015956630916239636" />
+      <entry key="S30" value="0.12435099546727323" />
+      <entry key="S60" value="0.4520886046719493" />
+      <entry key="M2" value="1.039340873420326" />
+      <entry key="M5" value="1.9035914562000484" />
+      <entry key="M10" value="2.380229543746158" />
+      <entry key="M15" value="2.6301226913595905" />
+      <entry key="M30" value="4.359070578653636" />
+      <entry key="H1" value="12.747311430070653" />
+      <entry key="H2" value="38.74265084009479" />
+      <entry key="H4" value="105.41245719118906" />
+      <entry key="D1" value="375.5157494380329" />
+      <entry key="W1" value="487.6922572833561" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.10083673206176423" />
+      <entry key="MS500" value="0.9464022478859162" />
+      <entry key="S2" value="4.338599889531317" />
+      <entry key="S5" value="6.995068436256783" />
+      <entry key="S10" value="9.567979658145285" />
+      <entry key="S30" value="18.01850895257602" />
+      <entry key="S60" value="29.5435049281701" />
+      <entry key="M2" value="46.11286921819195" />
+      <entry key="M5" value="70.51210890173951" />
+      <entry key="M10" value="90.14595791936075" />
+      <entry key="M15" value="101.71290915375272" />
+      <entry key="M30" value="122.0416767132362" />
+      <entry key="H1" value="154.82585365399473" />
+      <entry key="H2" value="238.78215201755506" />
+      <entry key="H4" value="470.14363699088756" />
+      <entry key="D1" value="1483.008442527399" />
+      <entry key="W1" value="1915.5452872794303" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N6VUOwVo7eq0JYyvQgTofyE1TO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/seku/Desktop/Progetti IntelJ",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/seku/Desktop/Progetti IntelJ/ProjectCurrentProgramming/ProjectCurrentProgramming2/src/Main.java",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="94129311-5a0c-4f0b-86f0-b8a501259153" name="Changes" comment="" />
+      <created>1796567522177</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796567522177</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="FirstThing" />
+    <MESSAGE value="All expect the code in Pagerank Plz fix it por favor u can do it!!!" />
+    <option name="LAST_COMMIT_MESSAGE" value="All expect the code in Pagerank Plz fix it por favor u can do it!!!" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.IndexOutOfBoundsException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/WithoutSincronization/Main.java</url>
+          <line>16</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/ProjectCurrentProgramming2/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
